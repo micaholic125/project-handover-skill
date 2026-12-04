@@ -1,6 +1,6 @@
 ---
 name: project-handover
-description: Package a project for migration to a new machine before a computer reset or device change. Use when the user asks to hand over, migrate, transfer, archive, or back up a project, or wants a self-contained handover folder with git history, evidence, restore steps, checksums, and verification.
+description: Package a project for migration to a new machine before a computer reset or device change (项目迁移交接 / 电脑重置前打包带走). Use when the user asks to hand over, migrate, transfer, archive, or back up a project, or wants a self-contained handover folder with git history, evidence, restore steps, checksums, and verification.
 metadata:
   version: "1.0.0"
 ---
