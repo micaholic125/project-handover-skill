@@ -1,0 +1,22 @@
+# Temporary / generated
+*.tmp
+*.bak
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local verification
+handover-verify-*/
+.tmp/
+tmp/
+
+# Secrets — never commit
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+credentials*
